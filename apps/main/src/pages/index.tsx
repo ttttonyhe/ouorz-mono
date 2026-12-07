@@ -221,19 +221,9 @@ const Home: NextPageWithLayout = () => {
 							className="text-blue-500 hover:underline">
 							Retrograde Labs
 						</a>{" "}
-						is a research-driven startup building the trust layer for AI. Our
-						research aims not only to uncover failure modes and address
-						fundamental bottlenecks, but to translate those insights into
-						systems that work in production and withstand the{" "}
-						<a
-							href="https://www.ycombinator.com/companies?industry=Security"
-							target="_blank"
-							rel="noopener noreferrer"
-							className="text-blue-500 hover:underline">
-							test of the market
-						</a>{" "}
-						and real customers. We build, grow, and scale products that turn
-						research ideas into practical solutions for real-world workflows.
+						is a research-driven startup dedicated to translating scientific
+						insights into practical systems that unlock immense commercial
+						value, while having safety & security as core value propositions.
 					</p>
 				</div>
 			</section>
@@ -495,40 +485,34 @@ const Home: NextPageWithLayout = () => {
 				</div>
 				<div className="mt-5 flex flex-col gap-y-4">
 					<ServiceCard
-						serviceRole="International Doctoral Student Award (IDSA)"
+						serviceRole="University of Waterloo"
 						serviceType="University"
-						serviceTitle="CAD 5,100 per term"
-						serviceOrganization="University of Waterloo"
+						serviceTitle={
+							<>
+								<p>David R. Cheriton Graduate Scholarship, CAD 20,000</p>
+								<p>University of Waterloo Graduate Scholarship, CAD 4,000</p>
+								<p>
+									International Doctoral Student Award (IDSA), CAD 5,100 per
+									term
+								</p>
+								<p>
+									International Master&apos;s Award of Excellence (IMAE), CAD
+									2,500 per term
+								</p>
+							</>
+						}
 					/>
 					<ServiceCard
-						serviceRole="University of Waterloo Graduate Scholarship"
-						serviceType="University"
-						serviceTitle="CAD 4,000"
-						serviceOrganization="University of Waterloo"
-					/>
-					<ServiceCard
-						serviceRole="AWS Startup Activate Credits (Portfolio)"
+						serviceRole="AWS Startup Portfolio"
 						serviceType="Industry"
-						serviceTitle="USD 25,000"
-						serviceOrganization="Amazon, Y Combinator"
+						serviceTitle="USD 35,000"
+						serviceOrganization="Amazon & Y Combinator"
 					/>
 					<ServiceCard
 						serviceRole="Lambda Research Grant Program"
 						serviceType="Industry"
 						serviceTitle="USD 5,000; Principal Investigator: N. Asokan"
 						serviceOrganization="λ (Lambda) AI"
-					/>
-					<ServiceCard
-						serviceRole="David R. Cheriton Graduate Scholarship"
-						serviceType="University"
-						serviceTitle="CAD 20,000"
-						serviceOrganization="University of Waterloo"
-					/>
-					<ServiceCard
-						serviceRole="International Master's Award of Excellence (IMAE)"
-						serviceType="University"
-						serviceTitle="CAD 2,500 per term"
-						serviceOrganization="University of Waterloo"
 					/>
 				</div>
 			</section>
