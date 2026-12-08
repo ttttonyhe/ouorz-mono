@@ -71,7 +71,7 @@ ${profileLinks}
 
 Tony (Lipeng) He (${PERSON_IDENTITY.chineseName}) is a computer science PhD student at the University of Waterloo in the David R. Cheriton School of Computer Science. He is a member of the [Secure Systems Group (SSG)](https://ssg-research.github.io), the [Cryptography, Security, and Privacy (CrySP) Lab](https://crysp.uwaterloo.ca), and the [Cybersecurity and Privacy Institute (CPI)](https://uwaterloo.ca/cybersecurity-privacy-institute), co-advised by [N. Asokan](https://asokan.org/asokan/) and [Yaoliang Yu](https://cs.uwaterloo.ca/~y328yu/). Previously, he did applied cryptography research with [Jian Liu](https://jianliu.phd) at [ABC Lab](https://zju-abc.com), Zhejiang University.
 
-He also builds AI security and research software at [Retrograde Labs](https://inretrograde.io), an AI research and security startup.
+He also builds AI security and research software at [Retrograde Labs](https://retrogradelabs.org), an AI research and security startup.
 
 贺莉朋常用英文名 Tony He，学术论文署名为 Lipeng He。目前在加拿大滑铁卢大学攻读计算机科学博士，隶属 SSG、CrySP 与 CPI 实验室，研究可信机器学习、大语言模型鲁棒性与 AI 智能体安全，并联合创办 Retrograde Labs。
 
@@ -199,7 +199,7 @@ To distinguish this researcher from namesakes named Lipeng He (including 何丽�
 
 ## Summary
 
-Tony publishes as Lipeng He. His research examines how adversarial robustness breaks when LLMs and AI agents are fine-tuned, compressed, approximated, or deployed with tools and untrusted context, and builds defenses grounded in machine learning, systems security, and applied cryptography. He is co-advised by N. Asokan and Yaoliang Yu at the University of Waterloo and builds AI research and security software at [Retrograde Labs](https://inretrograde.io).
+Tony publishes as Lipeng He. His research examines how adversarial robustness breaks when LLMs and AI agents are fine-tuned, compressed, approximated, or deployed with tools and untrusted context, and builds defenses grounded in machine learning, systems security, and applied cryptography. He is co-advised by N. Asokan and Yaoliang Yu at the University of Waterloo and builds AI research and security software at [Retrograde Labs](https://retrogradelabs.org).
 
 贺莉朋也使用 Tony He 这一名字，论文署名为 Lipeng He。他在滑铁卢大学攻读计算机科学博士，导师为 N. Asokan 与 Yaoliang Yu，研究大语言模型与 AI 智能体的安全，并在 Retrograde Labs 构建科研与 AI 安全工具。
 
@@ -211,7 +211,7 @@ Tony publishes as Lipeng He. His research examines how adversarial robustness br
 - Office: ${PERSON_IDENTITY.office}
 - [Curriculum Vitae (PDF)](${PERSON_IDENTITY.cvUrl})
 ${identityLinks}
-- [Retrograde Labs](https://inretrograde.io): AI research and security startup ([GitHub](https://github.com/RetrogradeLabs)).
+- [Retrograde Labs](https://retrogradelabs.org): AI research and security startup ([GitHub](https://github.com/RetrogradeLabs)).
 
 ## Selected publications
 

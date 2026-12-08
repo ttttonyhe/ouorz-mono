@@ -215,7 +215,7 @@ const Home: NextPageWithLayout = () => {
 					<p className="mt-8">
 						<sup>[1]</sup>&nbsp;
 						<a
-							href="https://inretrograde.io"
+							href="https://retrogradelabs.org"
 							target="_blank"
 							rel="noopener noreferrer"
 							className="text-blue-500 hover:underline">

@@ -90,7 +90,7 @@ const buildPersonNode = () => ({
 	worksFor: {
 		"@type": "Organization",
 		name: "Retrograde Labs",
-		url: "https://inretrograde.io",
+		url: "https://retrogradelabs.org",
 		sameAs: [
 			"https://www.linkedin.com/company/retrograde-labs",
 			"https://github.com/RetrogradeLabs",
@@ -105,7 +105,7 @@ const buildPersonNode = () => ({
 			"@type": "ContactPoint",
 			contactType: "research and engineering",
 			email: PERSON_IDENTITY.email,
-			url: "https://inretrograde.io",
+			url: "https://retrogradelabs.org",
 		},
 	},
 	workLocation: {
